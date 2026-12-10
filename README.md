@@ -13,4 +13,4 @@ Computer Science student at **Yachay Tech University** (Ecuador). I like buildin
 - **[Yoliloop](https://github.com/BR2903/yoliloop):** PHP/MySQL e-commerce catalog for a handmade bracelet store, deployed on Heroku.
 - **[Tecnocinético](https://github.com/BR2903/Tecnocinetico):** post-apocalyptic tech mod for Minecraft 1.20.1 (Java, Forge).
 
-📫 Open to **remote internships & freelance**. Timezone UTC-5.
+📫 Open to **remote internships & freelance**. Timezone UTC-5. · [LinkedIn](https://www.linkedin.com/in/bryan-amaya-br2903/)
